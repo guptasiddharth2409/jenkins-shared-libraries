@@ -1,1 +1,1 @@
-# jenkins
+# jenkins-shared-libraries
